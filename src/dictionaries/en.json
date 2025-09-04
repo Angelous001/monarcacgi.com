@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login"
+  },
+  "hero": {
+    "title": "Your Home, Our Royal Commitment",
+    "subtitle": "Professional home cleaning, expert repairs, and specialized carpet care — all from Monarca Home Services.",
+    "cta": "Get Free Quote",
+    "learn_more": "Learn More",
+    "call_now": "Call Now"
+  },
+  "services": {
+    "title": "Our Royal Services",
+    "subtitle": "Professional home services designed to make your life easier and your home beautiful.",
+    "reyes_maids": {
+      "title": "Reyes Maids",
+      "desc": "Professional cleaning services for your home",
+      "features": [
+        "Light & deep cleaning",
+        "Flexible scheduling",
+        "Reliable technicians",
+        "Eco-friendly products"
+      ]
+    },
+    "handyman": {
+      "title": "Handyman Pérez",
+      "desc": "Expert repairs and maintenance services",
+      "features": [
+        "Plumbing & electrical",
+        "Drywall & painting",
+        "Licensed & insured",
+        "Quality guarantee"
+      ]
+    },
+    "maid_assistant": {
+      "title": "Maid Assistant",
+      "desc": "Personal assistance for daily home support",
+      "features": [
+        "Personal assistance",
+        "Customized routines",
+        "Daily support",
+        "Family-friendly"
+      ]
+    },
+    "reyes_carpet_cleaning": {
+      "title": "Reyes Carpet Cleaning",
+      "desc": "Professional carpet and upholstery cleaning with car detailing services",
+      "features": [
+        "Wall-to-wall carpet cleaning",
+        "Sofa & upholstery care",
+        "Car detailing services",
+        "Free pickup & delivery"
+      ]
+    }
+  },
+  "common": {
+    "read_more": "Read More",
+    "contact_us": "Contact Us",
+    "get_quote": "Get Quote",
+    "book_now": "Book Now",
+    "call_for_quote": "Call for Quote",
+    "available_24_7": "Available 24/7",
+    "starting_at": "Starting at",
+    "licensed_insured": "Licensed & Insured",
+    "satisfaction_guarantee": "Satisfaction Guarantee"
+  },
+  "footer": {
+    "tagline": "Your Home, Our Royal Commitment",
+    "contact": "Contact Information",
+    "services_title": "Services",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2025 Monarca Corporate Group Inc. All rights reserved."
+  },
+  "stats": {
+    "happy_clients": "Happy Clients",
+    "services_completed": "Services Completed",
+    "years_experience": "Years Experience",
+    "average_rating": "Average Rating"
+  }
+}

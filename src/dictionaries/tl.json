@@ -1,0 +1,87 @@
+{
+  "nav": {
+    "home": "Tahanan",
+    "services": "Mga Serbisyo",
+    "about": "Tungkol Sa Amin",
+    "contact": "Makipag-ugnayan",
+    "login": "Mag-login"
+  },
+  "hero": {
+    "title": "Ang Inyong Tahanan, Ang Aming Royal na Pangako",
+    "subtitle": "Professional na paglilinis ng tahanan, dalubhasa na pag-aayos, at specialized na pag-aalaga ng carpet — lahat mula sa Monarca Home Services.",
+    "cta": "Libreng Quote",
+    "learn_more": "Matuto Pa",
+    "call_now": "Tumawag Ngayon"
+  },
+  "services": {
+    "title": "Ang Aming Royal na Mga Serbisyo",
+    "subtitle": "Professional na mga serbisyo sa tahanan na idinisenyo para gawing mas madali ang inyong buhay at maganda ang inyong tahanan.",
+    "reyes_maids": {
+      "title": "Reyes Maids",
+      "desc": "Professional na serbisyo ng paglilinis para sa inyong tahanan",
+      "features": [
+        "Magaan at malalim na paglilinis",
+        "Flexible na mga oras",
+        "Mapagkakatiwalaang mga technician",
+        "Eco-friendly na mga produkto"
+      ]
+    },
+    "handyman": {
+      "title": "Handyman Pérez",
+      "desc": "Dalubhasa na pag-aayos at maintenance na mga serbisyo",
+      "features": [
+        "Plumbing at kuryente",
+        "Drywall at pagpipinta",
+        "Licensed at insured",
+        "Garantiya ng kalidad"
+      ]
+    },
+    "maid_assistant": {
+      "title": "Katulong sa Tahanan",
+      "desc": "Personal na tulong para sa araw-araw na suporta sa tahanan",
+      "features": [
+        "Personal na tulong",
+        "Customized na mga routine",
+        "Araw-araw na suporta",
+        "Family-friendly"
+      ]
+    },
+    "reyes_carpet_cleaning": {
+      "title": "Reyes Carpet Cleaning",
+      "desc": "Professional na paglilinis ng carpet at upholstery kasama ang car detailing services",
+      "features": [
+        "Wall-to-wall carpet cleaning",
+        "Pag-aalaga ng sofa at upholstery",
+        "Car detailing services",
+        "Libreng pickup at delivery"
+      ]
+    }
+  },
+  "common": {
+    "read_more": "Basahin Pa",
+    "contact_us": "Makipag-ugnayan",
+    "get_quote": "Kumuha ng Quote",
+    "book_now": "Mag-book Ngayon",
+    "call_for_quote": "Tumawag para sa Quote",
+    "available_24_7": "Available 24/7",
+    "starting_at": "Nagsisimula sa",
+    "licensed_insured": "Licensed at Insured",
+    "satisfaction_guarantee": "Garantiya ng Kasiyahan"
+  },
+  "footer": {
+    "tagline": "Ang Inyong Tahanan, Ang Aming Royal na Pangako",
+    "contact": "Impormasyon sa Pakikipag-ugnayan",
+    "services_title": "Mga Serbisyo",
+    "quick_links": "Mabilis na mga Link",
+    "follow_us": "Sundin Kami",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2025 Monarca Corporate Group Inc. Lahat ng karapatan ay nakalaan."
+  },
+  "stats": {
+    "happy_clients": "Masayang mga Kliyente",
+    "services_completed": "Natapos na mga Serbisyo",
+    "years_experience": "Taong Karanasan",
+    "average_rating": "Average na Rating"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "login": "Iniciar Sesión"
+  },
+  "hero": {
+    "title": "Tu Hogar, Nuestro Compromiso Real",
+    "subtitle": "Limpieza profesional del hogar, reparaciones expertas y cuidado especializado de alfombras — todo de Monarca Home Services.",
+    "cta": "Cotización Gratis",
+    "learn_more": "Saber Más",
+    "call_now": "Llamar Ahora"
+  },
+  "services": {
+    "title": "Nuestros Servicios Reales",
+    "subtitle": "Servicios profesionales para el hogar diseñados para hacer tu vida más fácil y tu hogar hermoso.",
+    "reyes_maids": {
+      "title": "Reyes Maids",
+      "desc": "Servicios de limpieza profesional para tu hogar",
+      "features": [
+        "Limpieza ligera y profunda",
+        "Horarios flexibles",
+        "Técnicos confiables",
+        "Productos ecológicos"
+      ]
+    },
+    "maid_assistant": {
+      "title": "Asistente del Hogar",
+      "desc": "Asistencia personal para el apoyo diario del hogar",
+      "features": [
+        "Asistencia personal",
+        "Rutinas personalizadas",
+        "Apoyo diario",
+        "Amigable para familias"
+      ]
+    },
+    "reyes_carpet_cleaning": {
+      "title": "Reyes Carpet Cleaning",
+      "desc": "Limpieza profesional de alfombras y tapicería con servicios de detailing automotriz",
+      "features": [
+        "Limpieza de alfombras pared a pared",
+        "Cuidado de sofás y tapicería",
+        "Servicios de detailing automotriz",
+        "Recogida y entrega gratis"
+      ]
+    }
+  },
+  "common": {
+    "read_more": "Leer Más",
+    "contact_us": "Contáctanos",
+    "get_quote": "Obtener Cotización",
+    "book_now": "Reservar Ahora",
+    "call_for_quote": "Llamar para Cotización",
+    "available_24_7": "Disponible 24/7",
+    "starting_at": "Desde",
+    "licensed_insured": "Licenciado y Asegurado",
+    "satisfaction_guarantee": "Garantía de Satisfacción"
+  },
+  "footer": {
+    "tagline": "Tu Hogar, Nuestro Compromiso Real",
+    "contact": "Información de Contacto",
+    "services_title": "Servicios",
+    "quick_links": "Enlaces Rápidos",
+    "follow_us": "Síguenos",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "copyright": "© 2025 Monarca Corporate Group Inc. Todos los derechos reservados."
+  },
+  "stats": {
+    "happy_clients": "Clientes Felices",
+    "services_completed": "Servicios Completados",
+    "years_experience": "Años de Experiencia",
+    "average_rating": "Calificación Promedio"
+  }
+}
